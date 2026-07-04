@@ -4,6 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>SPecial Person</title>
+<style>
+  @media only screen and (max-width:480px){
+    .outer-frame{ width:100% !important; border-radius:0 !important; }
+    .outer-pad{ padding:28px 14px !important; }
+    .card{ width:100% !important; }
+    .card-pad{ padding:20px 16px !important; }
+    .avatar-cell{ display:block !important; width:100% !important; text-align:center; padding-bottom:12px; }
+    .spacer-cell{ display:none !important; }
+    .text-cell{ display:block !important; width:100% !important; text-align:center; }
+    .name-line{ font-size:17px !important; }
+    .msg-line{ font-size:13px !important; }
+  }
+</style>
 </head>
 <body style="margin:0;padding:0;background:#f3e9e4;font-family:'Poppins',Arial,sans-serif;">
 
@@ -12,28 +25,28 @@
 <td align="center">
 
   <!-- outer photo-style frame -->
-  <table role="presentation" width="600" cellpadding="0" cellspacing="0" style="background:#f6d9d2;border-radius:6px;">
+  <table role="presentation" class="outer-frame" width="600" cellpadding="0" cellspacing="0" style="width:600px;max-width:600px;background:#f6d9d2;border-radius:6px;">
   <tr>
-    <td style="padding:60px 40px;">
+    <td class="outer-pad" style="padding:60px 40px;">
 
       <!-- business-card -->
-      <table role="presentation" width="520" cellpadding="0" cellspacing="0" align="center" style="background:#ffffff;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.15);">
+      <table role="presentation" class="card" width="520" cellpadding="0" cellspacing="0" align="center" style="width:520px;max-width:520px;background:#ffffff;border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,0.15);">
       <tr>
-        <td style="padding:28px 30px;">
+        <td class="card-pad" style="padding:28px 30px;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
           <tr>
             <!-- avatar -->
-            <td width="64" valign="top">
-              <table role="presentation" width="60" height="60" cellpadding="0" cellspacing="0" style="background:#ffe3ea;border-radius:50%;">
+            <td class="avatar-cell" width="64" valign="top">
+              <table role="presentation" width="60" height="60" cellpadding="0" cellspacing="0" style="background:#ffe3ea;border-radius:50%;margin:0 auto;">
               <tr><td align="center" valign="middle" style="font-size:26px;">💗</td></tr>
               </table>
             </td>
-            <td width="16"></td>
+            <td class="spacer-cell" width="16"></td>
             <!-- text block -->
-            <td valign="top">
+            <td class="text-cell" valign="top">
               <table role="presentation" width="100%" cellpadding="0" cellspacing="0">
               <tr>
-                <td style="font-size:19px;font-weight:600;color:#eb5db4;">
+                <td class="name-line" style="font-size:19px;font-weight:600;color:#eb5db4;">
                   Your Wifey ❤️<span style="background:#afe99e;padding:1px 6px;border-radius:3px ;"> Loves You Forever</span>
                 </td>
               </tr>
@@ -42,14 +55,14 @@
                   sahil &middot; My Hubby
                 </td>
               </tr>
-            
+
               <tr>
-                <td style="font-size:13px;color:#6d6e6c;padding:3px 0;">
+                <td class="msg-line" style="font-size:13px;color:#6d6e6c;padding:3px 0;">
                   <span style="color:#e98bb0;font-weight:600;letter-spacing:.5px;">MESSAGE:</span>&nbsp; Every day with you feels like my favorite chapter. Thank you for loving me, making me laugh, and standing by my side through everything. No matter how busy life gets, you'll always be my safe place and my biggest blessing. I love you more than words can ever express. ❤️
                 </td>
               </tr>
               <tr>
-                <td style="font-size:13px;color:#eb9fe4;padding:3px 0;">
+                <td class="msg-line" style="font-size:13px;color:#eb9fe4;padding:3px 0;">
                  <span style="color:#e98bb0;font-weight:600;">From:</span>
 Your Loving Wife 💕
                 </td>

@@ -66,14 +66,14 @@ navLinks.forEach(link => {
 });
 
 // ---------- Prefilled email: select-all on focus for easy replace ----------
-const rsvpEmail = document.getElementById('rsvp-email');
+const rsvpEmail = document.getElementById('from-email');
 if(rsvpEmail){
   rsvpEmail.addEventListener('focus', () => rsvpEmail.select());
 }
 
-// ---------- RSVP form (EmailJS) ----------
+// ---------- Love form (EmailJS) ----------
 // Sign up free at emailjs.com, add an email service (Gmail etc), create a
-// template with variables: from_name, from_email, status, message.
+// template with variable: to_email.
 // Then paste your 3 IDs below.
 const EMAILJS_PUBLIC_KEY = 'jdU1_us1uPfgIROgu';
 const EMAILJS_SERVICE_ID = 'service_goia8gl';
@@ -83,15 +83,12 @@ if(window.emailjs){
   emailjs.init({ publicKey: EMAILJS_PUBLIC_KEY });
 }
 
-const rsvpForm = document.getElementById('rsvp-form');
+const rsvpForm = document.getElementById('love-form');
 const formStatus = document.getElementById('form-status');
 
 function getRsvpFormData(){
   return {
-    from_name: document.getElementById('rsvp-name').value,
-    from_email: document.getElementById('rsvp-email').value,
-    status: document.getElementById('rsvp-status').value,
-    message: document.getElementById('rsvp-message').value
+    to_email: document.getElementById('from-email').value
   };
 }
 
@@ -117,7 +114,7 @@ if(rsvpForm){
       .then(() => {
         btn.textContent = 'Sent! 🎉';
         formStatus.style.color = '#3a9d5d';
-        formStatus.textContent = 'RSVP sent — check your inbox soon!';
+        formStatus.textContent = 'Message sent — check your inbox soon!';
         rsvpForm.reset();
       })
       .catch((err) => {
