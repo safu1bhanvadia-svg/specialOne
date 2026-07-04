@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Warning Label ⚠️</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="floaters"></div>
+
+<div class="card">
+  <div class="stamp" style="border-color:var(--yellow); color:#c99a00;">⚠️ WARNING LABEL</div>
+  <h1 class="title">Handle Sahil With Care</h1>
+
+  <p class="message" id="typeMsg"></p>
+
+  <div class="photo-row">
+    <div class="photo-frame">
+      <div class="photo-placeholder">😜</div>
+      <div class="photo-caption">danger zone</div>
+    </div>
+  </div>
+
+  <div class="dots">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <button class="btn btn-next" onclick="location.href='page4.html'">Next 👉</button>
+</div>
+
+<footer class="small">page 3 / 5</footer>
+
+<script src="js/script.js"></script>
+<script>
+  spawnFloaters(['⚠️','😂','🎈','🔥'], 16);
+  typeWriter('typeMsg', "CAUTION: contains excessive charm, random dad jokes, and an unhealthy love for cake. Side effects of being near Sahil include: uncontrollable smiling and craving pizza at 2am. 🍕");
+</script>
+</body>
+</html>

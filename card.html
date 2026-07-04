@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sahil 🎂</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="floaters"></div>
+
+<div class="card">
+  <div class="cake-wrap" id="cake">
+    🎂<span class="flame">🕯️</span>
+  </div>
+  <p class="hint">(tap the cake to blow the candle)</p>
+
+  <h1 class="title">Happy Birthday</h1>
+  <p class="balloon-name">Sahil 💖</p>
+
+  <p class="message">
+    Hope your day is filled with cake, laughter, and zero adulting.
+    Thank u for being the most chaotic, caring, funniest human I know.
+    Here's to another year of inside jokes, terrible puns, and being absolute besties.
+    Enjoy your day, cutie 😘🎉
+  </p>
+
+  <div class="photo-row">
+    <div class="photo-frame">
+      <div class="photo-placeholder">💕</div>
+      <div class="photo-caption">us, always</div>
+    </div>
+    <div class="photo-frame">
+      <div class="photo-placeholder">🎂</div>
+      <div class="photo-caption">cake time!</div>
+    </div>
+    <div class="photo-frame">
+      <div class="photo-placeholder">📷</div>
+      <div class="photo-caption">memories</div>
+    </div>
+  </div>
+
+  <div class="dots">
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot active"></span>
+  </div>
+
+  <button class="btn btn-next" onclick="location.href='index.html'">Replay 🔁</button>
+</div>
+
+<footer class="small">page 5 / 5 — the end 💖</footer>
+
+<script src="js/script.js"></script>
+<script>
+  spawnFloaters(['🎈','🎉','💖','🎊','🥳'], 22);
+  initCake('cake');
+  setTimeout(() => burstConfetti(80), 500);
+</script>
+</body>
+</html>

@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Sahil 🎂</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="floaters"></div>
+
+<div class="book-stage">
+  <div class="book" id="book">
+
+    <div class="leaf">
+      <div class="stamp">BREAKING NEWS 🚨</div>
+      <h1 class="title">Official Announcement</h1>
+      <p class="message" id="typeMsg1"></p>
+      <div class="photo-row">
+        <div class="photo-frame">
+          <div class="photo-placeholder">📸</div>
+          <div class="photo-caption">that one goofy pic</div>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">🤳</div>
+          <div class="photo-caption">certified cutie</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="leaf">
+      <div class="emoji-duo"><span>📜</span><span>😂</span></div>
+      <h1 class="title">Official Birthday Rules for Sahil</h1>
+      <p class="subtitle">(hover each rule, they mean it)</p>
+      <ul class="list">
+        <li>Rule 1: Cake comes before responsibilities. Always.</li>
+        <li>Rule 2: You are legally allowed to be extra today.</li>
+        <li>Rule 3: Every joke you make is 200% funnier, that's science.</li>
+        <li>Rule 4: Free hugs quota: unlimited.</li>
+        <li>Rule 5: Aging is temporary, being awesome is forever.</li>
+      </ul>
+    </div>
+
+    <div class="leaf">
+      <div class="stamp" style="border-color:var(--yellow); color:#c99a00;">⚠️ WARNING LABEL</div>
+      <h1 class="title">Handle Sahil With Care</h1>
+      <p class="message" id="typeMsg3"></p>
+      <div class="photo-row">
+        <div class="photo-frame">
+          <div class="photo-placeholder">😜</div>
+          <div class="photo-caption">danger zone</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="leaf">
+      <div class="emoji-duo"><span>🏆</span><span>🥇</span></div>
+      <h1 class="title">Certificate of Awesomeness</h1>
+      <p class="subtitle">this is hereby awarded to</p>
+      <p class="balloon-name">Sahil</p>
+      <p class="message">for outstanding achievements in being one-of-a-kind, making everyone laugh, and surviving another year of chaos like an absolute legend. 🎖️</p>
+      <div class="photo-row">
+        <div class="photo-frame">
+          <div class="photo-placeholder">🏅</div>
+          <div class="photo-caption">the legend himself</div>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">😎</div>
+          <div class="photo-caption">too cool for cake</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="leaf">
+      <div class="emoji-duo"><span>🌷</span><span>🧸</span></div>
+      <h1 class="title">A Little Garden of Wishes</h1>
+      <div class="flower-row">
+        <span>🌸</span><span>🌼</span><span>🌷</span><span>🌻</span><span>🌺</span>
+      </div>
+      <div class="photo-row">
+        <div class="photo-frame">
+          <div class="photo-placeholder">📷</div>
+          <div class="photo-caption">memory one</div>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">💌</div>
+          <div class="photo-caption">for u</div>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">🎀</div>
+          <div class="photo-caption">cutie patootie</div>
+        </div>
+      </div>
+      <ul class="list wish-list">
+        <li>🌟 Wishing u sunshine on every cloudy day</li>
+        <li>🎈 Wishing u laughs that never run out</li>
+        <li>🍰 Wishing u cake in every size, every day</li>
+        <li>💌 Wishing u love, always and forever</li>
+      </ul>
+      <p class="message">Sending u a whole garden of wishes n hugs today, cutie 🌷🧸</p>
+    </div>
+
+    <div class="leaf">
+      <div class="cake-wrap" id="cake">
+        🎂<span class="flame">🕯️</span>
+      </div>
+      <p class="hint">(tap the cake to blow the candle)</p>
+      <h1 class="title">Happy Birthday</h1>
+      <p class="balloon-name">Sahil 💖</p>
+      <p class="message">
+        Hope your day is filled with cake, laughter, and zero adulting.
+        Thank u for being the most chaotic, caring, funniest human I know.
+        Here's to another year of inside jokes, terrible puns, and being absolute besties.
+        Enjoy your day, cutie 😘🎉
+      </p>
+      <div class="photo-row">
+        <div class="photo-frame">
+          <div class="photo-placeholder">💕</div>
+          <div class="photo-caption">us, always</div>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">🎂</div>
+          <div class="photo-caption">cake time!</div>
+        </div>
+        <div class="photo-frame">
+          <div class="photo-placeholder">📷</div>
+          <div class="photo-caption">memories</div>
+        </div>
+      </div>
+      <button class="btn btn-next" onclick="location.href='message.html'">See Something Special 💌</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="book-nav">
+  <button class="btn btn-next" id="prevBtn">👈 Prev</button>
+  <button class="btn btn-next" id="nextBtn">Next 👉</button>
+</div>
+
+<footer class="small">flip through, cutie 💖</footer>
+
+<script src="js/script.js"></script>
+<script>
+  spawnFloaters(['🎉','🥳','⭐','💫','🎈','💖','🌸'], 18);
+
+  const NEWS_TEXT = "Scientists have confirmed it: Sahil is officially one year cooler, one year funnier, and 100% more likely to steal the last slice of cake today. Stay alert. 🎂";
+  const WARNING_TEXT = "CAUTION: contains excessive charm, random dad jokes, and an unhealthy love for cake. Side effects of being near Sahil include: uncontrollable smiling and craving pizza at 2am. 🍕";
+
+  document.getElementById('typeMsg1').textContent = NEWS_TEXT;
+  document.getElementById('typeMsg3').textContent = WARNING_TEXT;
+  fitBookHeight('book');
+  document.getElementById('typeMsg1').textContent = '';
+  document.getElementById('typeMsg3').textContent = '';
+
+  window.addEventListener('resize', () => fitBookHeight('book'));
+
+  initBook({
+    prevId: 'prevBtn',
+    nextId: 'nextBtn',
+    onEnter: (i) => {
+      if (i === 0) {
+        typeWriter('typeMsg1', NEWS_TEXT);
+      }
+      if (i === 2) {
+        typeWriter('typeMsg3', WARNING_TEXT);
+      }
+      if (i === 5) {
+        initCake('cake');
+        setTimeout(() => burstConfetti(80), 400);
+      }
+    }
+  });
+</script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Breaking News 🚨</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="floaters"></div>
+
+<div class="card">
+  <div class="stamp">BREAKING NEWS 🚨</div>
+  <h1 class="title">Official Announcement</h1>
+
+  <p class="message" id="typeMsg"></p>
+
+  <div class="photo-row">
+    <div class="photo-frame">
+      <div class="photo-placeholder">📸</div>
+      <div class="photo-caption">that one goofy pic</div>
+    </div>
+    <div class="photo-frame">
+      <div class="photo-placeholder">🤳</div>
+      <div class="photo-caption">certified cutie</div>
+    </div>
+  </div>
+
+  <div class="dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+  <button class="btn btn-next" onclick="location.href='page2.html'">Next 👉</button>
+</div>
+
+<footer class="small">page 1 / 5</footer>
+
+<script src="js/script.js"></script>
+<script>
+  spawnFloaters(['🎉','🥳','⭐','💫'], 16);
+  typeWriter('typeMsg', "Scientists have confirmed it: Sahil is officially one year cooler, one year funnier, and 100% more likely to steal the last slice of cake today. Stay alert. 🎂");
+</script>
+</body>
+</html>

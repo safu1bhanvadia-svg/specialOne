@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Surprise for Sahil 🎉</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="floaters"></div>
+
+<div class="card">
+  <div class="emoji-duo">
+    <span>🐻</span><span>🐰</span>
+  </div>
+  <h1 class="title">I made something special for u, Sahil 😘</h1>
+  <p class="subtitle">do u wanna see it?</p>
+
+  <div class="btn-row" id="btnRow">
+    <button class="btn btn-yes" onclick="location.href='book.html'">YES</button>
+    <button class="btn btn-no" id="noBtn">NO</button>
+  </div>
+</div>
+
+<footer class="small">made with 💖 just for you</footer>
+
+<script src="js/script.js"></script>
+<script>
+  spawnFloaters(['💖','🎈','✨','🎉','💌'], 18);
+  initDodgeButton('noBtn', 'btnRow');
+</script>
+</body>
+</html>
